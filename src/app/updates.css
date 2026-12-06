@@ -1,4 +1,3 @@
-/* Follow-up enhancements: autoplay hero, richer career exploration and direct contact */
 .hero-slide-button.active .hero-slide-track span{width:100%;transform-origin:left center;animation:hero-slide-fill 5s linear forwards}
 @keyframes hero-slide-fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 .contact-home-method .contact-location-text{display:inline-block;color:var(--body);font-size:12px}
@@ -6,7 +5,6 @@
 .footer-contact-link:hover{gap:12px}
 .contact-page-form{scroll-margin-top:110px}
 
-/* A card has two clear actions: learn about the field, or share a CV. */
 .career-card{min-height:385px}
 .career-card-preview{display:block;color:inherit;outline-offset:5px}
 .career-card-preview:hover h3{color:var(--orange-deep)}
@@ -20,7 +18,6 @@
 .career-card-actions .career-card-link{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0;padding:11px 12px;border:0;background:#fff0db;color:var(--navy);font-size:11px;font-weight:800;transition:background .2s}
 .career-card-actions .career-card-link:hover{background:var(--orange);color:var(--navy)}
 
-/* Individual career field pages */
 .career-detail-intro{background:#fff}
 .career-detail-back{display:inline-flex;align-items:center;gap:9px;margin-bottom:40px;color:var(--navy);font-size:12px;font-weight:800;transition:gap .2s,color .2s}
 .career-detail-back:hover{gap:14px;color:var(--orange-deep)}
@@ -67,3 +64,57 @@
 
 @media(max-width:900px){.career-detail-intro-grid{grid-template-columns:1fr;gap:38px}.career-detail-aside{max-width:620px}.career-role-heading{align-items:start;flex-direction:column;gap:14px}.related-careers-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:640px){.career-card{min-height:0}.career-card-preview p{min-height:0}.career-detail-back{margin-bottom:27px}.career-detail-copy>p:not(.eyebrow):not(.section-lead){font-size:13px}.career-detail-aside{padding:32px 25px}.career-detail-aside h3{font-size:24px}.career-role-grid,.related-careers-grid{grid-template-columns:1fr}.career-role-heading>p{font-size:13px}.career-role-card summary{padding:19px 18px;gap:13px}.career-role-icon{width:44px;height:44px}.career-role-title{font-size:14px}.career-role-body{margin:0 18px 22px 75px}.related-careers-heading{align-items:start;flex-direction:column;gap:18px}.related-career-card{min-height:90px}.footer-bottom>div{flex-wrap:wrap;gap:12px 20px}}
+
+.developer-credit {
+  text-align: center;
+  padding: 2rem 0 2.5rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.15);
+  margin-top: 1rem;
+}
+
+.developer-credit p {
+  margin: 0.35rem 0;
+}
+
+.developer-credit-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #ffffff;
+  letter-spacing: 0.01em;
+}
+
+.developer-credit-title a {
+  color: #f97316;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.developer-credit-title a:hover {
+  color: #fb923c;
+}
+
+.developer-credit-line {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.developer-credit-line a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.developer-credit-line a:hover {
+  text-decoration: underline;
+  color: #f97316;
+}
+
+@media (max-width: 600px) {
+  .developer-credit-title {
+    font-size: 1rem;
+  }
+  .developer-credit-line {
+    font-size: 0.9375rem;
+  }
+}

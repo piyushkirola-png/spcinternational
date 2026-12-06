@@ -98,11 +98,11 @@ export default async function ContactPage({
                   <h3>Email us</h3>
                   <p>
                     Have an enquiry or need more information? Write to us at
-                    info@scpinternational.online.
+                    info@spcinternational.online.
                   </p>
 
-                  <a href="mailto:info@scpinternational.online">
-                    info@scpinternational.online <MoveUpRight size={16} />
+                  <a href="mailto:info@spcinternational.online">
+                    info@spcinternational.online <MoveUpRight size={16} />
                   </a>
                 </div>
               </div>

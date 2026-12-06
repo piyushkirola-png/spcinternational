@@ -22,6 +22,15 @@ export function SiteFooter() {
         <div className="footer-column footer-address"><h3>Visit our office</h3><div className="footer-address-body"><MapPin size={18} strokeWidth={1.8} /><p>SPC INTERNATIONAL<br />{officeAddress}</p></div><a href={whatsappLink("Hello SPC International, I would like to contact your New Delhi office.")} className="footer-contact-link">WhatsApp {whatsappDisplay} <ArrowUpRight size={15} /></a></div>
       </div>
       <div className="site-container footer-bottom"><p>© {new Date().getFullYear()} SPC INTERNATIONAL. All rights reserved.</p><div><Link href="/terms">Terms &amp; conditions</Link><Link href="/privacy">Privacy policy</Link><Link href="/contact">Contact us <ArrowRight size={14} /></Link></div></div>
+      <div className="site-container developer-credit">
+        <p className="developer-credit-title">
+          Designed &amp; Developed by{" "}
+          <a href="https://aarsonitsolutions.com" target="_blank" rel="noopener noreferrer">Aarson IT Solutions</a>
+        </p>
+        <p className="developer-credit-line">Registered Address: OC 809, 8th Floor, Gaur City Centre, Gaur Chowk, Sector 4, Greater Noida, Uttar Pradesh – 201318, India</p>
+        <p className="developer-credit-line">Tel: <a href="tel:+919599664226">+91 95996 64226</a> | <a href="tel:+919711881858">+91 97118 81858</a></p>
+        <p className="developer-credit-line">Email: <a href="mailto:info@aarsonitsolutions.com">info@aarsonitsolutions.com</a></p>
+      </div>
     </footer>
   );
 }
